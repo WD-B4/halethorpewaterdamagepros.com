@@ -1,0 +1,2 @@
+# Cloudflare Pages redirects. Intentionally empty: clean URLs resolve natively.
+# Add real cross-domain or legacy-path redirects below if ever needed.
